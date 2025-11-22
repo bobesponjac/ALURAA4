@@ -1,0 +1,89 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "source": ["## Aula 1"]
+    },
+    {
+      "cell_type": "code",
+      "source": ["print(\"I Competição de Programação da Start\")"],
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "ano = \"II\"\n",
+        "print(ano, \"Competição de Programação da Start\")"
+      ],
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": ["print(f\"{ano} Competição de Programação da Start\")"],
+      "execution_count": null,
+      "outputs": []
+    },
+
+    {
+      "cell_type": "markdown",
+      "source": ["## Aula 2"]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "livro_ficcao = 10\n",
+        "livro_nficcao = 8\n",
+        "livro_infantil = 6\n",
+        "pontos_rodrigo = livro_ficcao + livro_nficcao + livro_infantil\n",
+        "print(f\"Os pontos totais do Rodrigo são: {pontos_rodrigo}\")"
+      ],
+      "execution_count": null,
+      "outputs": []
+    },
+
+    {
+      "cell_type": "markdown",
+      "source": ["## Aula 3"]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "total_figurinhas = int(input(\"Digite o total de figurinhas: \"))\n",
+        "numero_amigos = int(input(\"Digite o número de amigos: \"))\n",
+        "fig_amigos = total_figurinhas // (numero_amigos + 2)\n",
+        "fig_joao = 2 * fig_amigos\n",
+        "print(f\"João recebeu {fig_joao} figurinhas.\")"
+      ],
+      "execution_count": null,
+      "outputs": []
+    },
+
+    {
+      "cell_type": "markdown",
+      "source": ["## Aula 4"]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "alunos = int(input(\"Digite alunos: \"))\n",
+        "monitores = int(input(\"Digite monitores: \"))\n",
+        "print(\"Pode ir\" if alunos + monitores <= 50 else \"Não pode ir\")"
+      ],
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
